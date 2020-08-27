@@ -4,5 +4,10 @@ Testausympäristö on virtualisoitu Windows 10 työasema. Vistualikoneen asetuks
 | Asetus | Arvo |
 |--- | --- |
 |VMWare versio | 15.5 |
-|Memory | 2 |
-|NVMe | 60 |
+|Prosesoriytimien määrä | 2 |
+|Keskusmuisti | 2 GB |
+|Levytila | 60 GB |
+Verkot | NAT 192.168.196.0/24
+
+## NAT verkon asetukset 
+Testauksessa tarvittavat palvelimet käyttävät osoitesajaan `192.168.196.0/24` kuuluvia osoitteita. NAT -verkon IP-osoite voidaan muuttaa VMWaren `Edit`-valikosta avaamalla `Network Editor`.
